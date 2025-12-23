@@ -1,0 +1,124 @@
+section {
+    width: 100%;
+    height: 100vh;
+    font-family: montserrat;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.ourProject-container {
+    width: 80%;
+    margin-top: 50px;
+}
+
+.our-text-content {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    font-family: montserrat;
+}
+
+.our-text-content h1 {
+    color: white;
+}
+
+.our-text-content p {
+    width: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.our-cards-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: auto;
+    margin-top: 50px;
+}
+
+
+.cards-component {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.one-cards {
+    width: 380px;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.one-cards img {
+    width: 85%;
+    height: 220px;
+}
+
+
+
+.cards-component-one {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.two-cards {
+    width: 380px;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.two-cards1 img {
+    width: 225px;
+    height: 220px;
+
+}
+
+.two-cards2 img {
+    width: 365px;
+    height: 220px;
+
+}
+
+.two-cards3 img {
+    width: 400px;
+    height: 220px;
+
+}
+
+.see-all-content {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: montserrat;
+
+}
+
+.see-all-content button {
+    border: none;
+    width: 120px;
+    height: 40px;
+    border-radius: 8px;
+    cursor: pointer;
+}

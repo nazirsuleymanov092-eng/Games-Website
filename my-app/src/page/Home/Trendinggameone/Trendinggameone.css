@@ -1,0 +1,51 @@
+/* Trendinggame-container-one basladi*/
+
+section {
+    width: 100%;
+    height: 100vh;
+    font-family: montserrat;
+}
+
+.Trendinggame-container-one {
+    width: 80%;
+}
+
+.Trendheadtext-one {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.Trendheadtext-one h1,
+p {
+    color: white;
+}
+
+.Trendheadtext-one p {
+    width: 670px;
+    height: 101px;
+    font-size: 20px;
+}
+
+
+.carposter {
+    display: flex;
+    justify-content: end;
+    width: 100%;
+    height: 600px;
+}
+
+.poster {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 600px;
+}
+
+.poster img {
+    width: 90%;
+    height: 443px;
+}

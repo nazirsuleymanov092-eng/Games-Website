@@ -1,0 +1,51 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 80px;
+    background-color: #000267;
+
+}
+
+nav {
+    width: 500px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul {
+
+    gap: 25px;
+}
+
+
+#contact {
+    width: 90px;
+    height: 35px;
+    border-radius: 8px;
+    background-color: #D80027;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+
+
+}
+
+.logo {
+
+    width: 60px;
+    height: 60px;
+    border: solid;
+    border-radius: 50%;
+}
+
+.logo img {
+
+    width: 100%;
+    height: 60px;
+    border-radius: 50%;
+}

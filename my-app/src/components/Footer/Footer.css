@@ -1,0 +1,276 @@
+/* footer hissesi */
+.footer {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.footer-head {
+    width: 100%;
+    height: 90vh;
+    background-color: #000267;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+.search-input-container {
+    width: 80%;
+    height: 350px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    font-family: montserrat;
+}
+
+.search-text-content {
+    width: 400px;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.search-text-content p {
+    width: 550px;
+}
+
+
+
+
+.search-text-content h1 {
+    color: white;
+}
+
+
+
+
+.search-content {
+    width: 100%;
+    height: 150px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+}
+
+
+.right-content {
+    width: 560px;
+    height: 95px;
+    position: relative;
+    left: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.right-content p {
+    width: 486px;
+    color: black;
+    font-size: 16px;
+    font-weight: 410;
+}
+
+
+
+.left-content {
+    width: 400px;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.left-content input {
+    position: relative;
+    left: 54px;
+    width: 450px;
+    height: 45px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.left-content button {
+    width: 100px;
+    height: 32px;
+    position: relative;
+    right: 27px;
+    border-radius: 8px;
+    background-color: #D80027;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+/* footer container */
+.footer-container {
+    width: 80%;
+    height: 400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* footer main */
+.footer-main {
+    width: 450px;
+    height: 200px;
+    display: flex;
+
+}
+
+.logos {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    font-family: montserrat;
+}
+
+.imm img {
+    border-radius: 50%;
+}
+
+.ppp {
+    width: 335px;
+}
+
+/* footer main son */
+
+
+/* footer-main1 */
+.footer-main1 {
+    width: 200px;
+    height: 200px;
+    box-sizing: border-box;
+}
+
+.main1-content {
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    font-family: montserrat;
+}
+
+#a-links {
+    width: 80px;
+    height: 30px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+#a-link {
+    width: 95px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#a-link a {
+    color: black;
+}
+
+/* footer-main1 son */
+
+
+/* footer-main2 */
+.footer-main2 {
+    width: 500px;
+    height: 200px;
+}
+
+.footer-mm {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    flex-direction: column;
+    font-family: montserrat;
+}
+
+.cont {
+    width: 80px;
+    height: 35px;
+    border-radius: 8px;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.p-lorem2 {
+    width: 300px;
+    height: 50px;
+}
+
+/* footer-main2 son */
+
+
+/* footer-main3 */
+.footer-main3 {
+    width: 400px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-main3 a {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+}
+
+/* footer-main2 son */
+
+
+/* footer-line */
+.footer-line {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: montserrat;
+}
+
+.line {
+    border: solid;
+    width: 100%;
+}
+
+/* footer-line son */
